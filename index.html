@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Basic HTML notes for beginners">
+  <title>HTML Important Notes</title>
+  <style>
+    :root {
+      --navy: #14213d;
+      --orange: #fca311;
+      --cream: #f8f9fa;
+      --text: #273044;
+      --border: #dfe3ea;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--cream);
+    }
+
+    header {
+      padding: 3rem 1rem;
+      text-align: center;
+      color: white;
+      background: var(--navy);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    header p {
+      margin: 0.5rem 0 0;
+      color: #e5e5e5;
+    }
+
+    main {
+      width: min(1000px, calc(100% - 2rem));
+      margin: 2rem auto;
+    }
+
+    section {
+      margin-bottom: 1.25rem;
+      padding: 1.25rem 1.5rem;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(20, 33, 61, 0.05);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--navy);
+      border-bottom: 3px solid var(--orange);
+    }
+
+    code,
+    pre {
+      font-family: Consolas, "Courier New", monospace;
+      background: #eef1f5;
+    }
+
+    code {
+      padding: 0.15rem 0.35rem;
+      border-radius: 4px;
+    }
+
+    pre {
+      padding: 1rem;
+      overflow-x: auto;
+      border-left: 4px solid var(--orange);
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 0.75rem;
+      text-align: left;
+      border: 1px solid var(--border);
+    }
+
+    th {
+      color: white;
+      background: var(--navy);
+    }
+
+    footer {
+      padding: 1.25rem;
+      text-align: center;
+      color: #e5e5e5;
+      background: var(--navy);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HTML Important Notes</h1>
+    <p>A quick beginner-friendly reference</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Basic Page Structure</h2>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello World!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    </section>
+
+    <section>
+      <h2>2. Common HTML Tags</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tag</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>&lt;h1&gt; to &lt;h6&gt;</code></td><td>Headings</td></tr>
+          <tr><td><code>&lt;p&gt;</code></td><td>Paragraph</td></tr>
+          <tr><td><code>&lt;a&gt;</code></td><td>Hyperlink</td></tr>
+          <tr><td><code>&lt;img&gt;</code></td><td>Image</td></tr>
+          <tr><td><code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;li&gt;</code></td><td>Lists</td></tr>
+          <tr><td><code>&lt;div&gt;</code></td><td>Generic container</td></tr>
+          <tr><td><code>&lt;span&gt;</code></td><td>Inline container</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Attributes</h2>
+      <p>Attributes provide extra information about an element.</p>
+      <pre><code>&lt;a href="https://example.com" target="_blank"&gt;Visit Website&lt;/a&gt;
+&lt;img src="photo.jpg" alt="Description of the photo"&gt;</code></pre>
+      <ul>
+        <li><code>id</code> gives an element a unique name.</li>
+        <li><code>class</code> applies styles to one or more elements.</li>
+        <li><code>href</code> specifies a link destination.</li>
+        <li><code>alt</code> describes an image for accessibility.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Semantic Elements</h2>
+      <p>Semantic tags describe the meaning and purpose of content.</p>
+      <ul>
+        <li><code>&lt;header&gt;</code>: introductory or navigational content</li>
+        <li><code>&lt;nav&gt;</code>: navigation links</li>
+        <li><code>&lt;main&gt;</code>: primary page content</li>
+        <li><code>&lt;section&gt;</code>: related group of content</li>
+        <li><code>&lt;article&gt;</code>: independent content</li>
+        <li><code>&lt;footer&gt;</code>: closing page or section content</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Forms</h2>
+      <pre><code>&lt;form action="/submit" method="post"&gt;
+  &lt;label for="name"&gt;Name:&lt;/label&gt;
+  &lt;input type="text" id="name" name="name" required&gt;
+  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+    </section>
+
+    <section>
+      <h2>6. Important Rules</h2>
+      <ul>
+        <li>HTML describes structure; CSS controls presentation.</li>
+        <li>Close tags and avoid incorrect nesting.</li>
+        <li>Use lowercase for tags and attribute names.</li>
+        <li>Always include a <code>&lt;meta name="viewport"&gt;</code> tag for mobile devices.</li>
+        <li>Use meaningful text and descriptive alternative text.</li>
+        <li>Validate HTML with the W3C Validator.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Happy Learning - HTML Basics</p>
+  </footer>
+</body>
+</html>
